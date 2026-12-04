@@ -2,6 +2,7 @@ Step,Filter,Remaining_Molecules,Removed_Molecules,Remaining_Percentage
 0,Initial molecules,358118,0,100
 1,QED >= 0.5,263970,94148,73.71
 2,TPSA <= 140,263970,0,73.71
+,AMES<=0.4,161952,102018,6140.00%
 3,Bioavailability >= 0.7,134460,27492,37.55
 4,Carcinogenicity <= 0.5,133596,864,37.31
 5,hERG <= 0.5,82248,51348,22.97

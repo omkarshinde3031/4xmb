@@ -1,0 +1,4 @@
+hydrophobic_interactions {UNK},"TYR 334, ARG 415, TYR 525, TYR 572, TYR 572"
+hydrogen_bonds {UNK},"ASN 414, ASN 414, ARG 415, ARG 415, ARG 483, SER 508, GLN 530, SER 555"
+pi_stacks {UNK},"TYR 572, PHE 577"
+pi_cation_interactions {UNK},ARG 415
