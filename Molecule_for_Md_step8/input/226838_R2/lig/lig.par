@@ -1,0 +1,177 @@
+* ---- 
+* Built parameters for lig.mol2 
+*    by user vzoete     Sat Nov 28 04:25:23 UTC 2026 
+* ---- 
+*
+
+BONDS
+HCMM CR    342.991     1.0930 
+CR   CR    306.432     1.5080 
+CR   NC=O  335.651     1.4360 
+NC=O C=O   419.491     1.3690 
+C=O  CB    322.985     1.4570 
+C=O  O=C   931.963     1.2220 
+CB   CB    401.068     1.3740 
+HCMM CB    381.853     1.0840 
+CB   NPYD  412.870     1.3330 
+CB   CLMM  243.102     1.7210 
+CR   NRP   276.638     1.4800 
+NRP  HNRP  443.528     1.0280 
+CR   CB    356.737     1.4860 
+CR   C=O   301.539     1.4920 
+C=O  OR    417.476     1.3550 
+HOCO OR    532.766     0.9810 
+
+ANGLES
+CB   CB   CB     48.145    119.9770 
+CB   CB   C=O    57.429    114.4750 
+CB   CB   HCMM   40.517    120.5710 
+CB   CB   NPYD   42.892    126.1390 
+NPYD CB   HCMM   49.872    115.5880 
+CB   NPYD CB     78.083    115.4060 
+NPYD CB   CLMM   81.033    113.8590 
+CB   CB   CLMM   68.367    118.4950 
+CB   CB   CR     57.788    120.4190 
+NPYD CB   CR     71.390    118.4320 
+HCMM CR   CR     45.770    110.5490 
+CR   CR   CR     61.243    109.6080 
+HCMM CR   HCMM   37.134    108.8360 
+HCMM CR   NC=O   53.255    107.6460 
+CR   CR   NC=O   75.564    109.9600 
+CR   NC=O C=O    59.084    119.6000 
+CR   NC=O CR     80.386    117.9090 
+CB   C=O  NC=O   79.234    112.4950 
+CB   C=O  O=C    52.823    119.9680 
+NC=O C=O  O=C    65.273    127.1520 
+HCMM CR   NRP    62.754    106.2240 
+CR   CR   NRP    84.848    106.4930 
+CR   NRP  CR     62.034    112.2510 
+CR   NRP  HNRP   41.452    111.2060 
+CB   CR   HCMM   45.122    109.4910 
+CB   CR   CR     54.406    108.6170 
+HCMM CR   C=O    46.778    108.3850 
+CR   CR   C=O    55.917    107.5170 
+CR   C=O  O=C    67.504    124.4100 
+CR   C=O  OR     75.060    109.7160 
+O=C  C=O  OR     83.120    124.4250 
+HOCO OR   C=O    41.956    111.9480 
+
+DIHEDRALS
+CB   CB   CB   NPYD     3.500  2   180.00 
+CB   CB   CB   HCMM     3.500  2   180.00 
+CB   CB   CB   CLMM     3.500  2   180.00 
+CB   C=O  NC=O CR       3.000  2   180.00 
+CB   CB   CB   CB       3.500  2   180.00 
+CB   CB   C=O  NC=O     1.250  2   180.00 
+CB   CB   C=O  O=C      1.250  2   180.00 
+CB   CB   NPYD CB       3.500  2   180.00 
+CB   CB   CB   C=O      3.500  2   180.00 
+CB   NPYD CB   CLMM     3.500  2   180.00 
+NPYD CB   CB   HCMM     3.500  2   180.00 
+CB   NPYD CB   HCMM     3.500  2   180.00 
+CB   CR   CR   HCMM     0.195  3     0.00 
+CB   CR   CR   NRP      0.150  3     0.00 
+CB   CB   CR   HCMM    -0.210  2   180.00 
+CB   CB   CR   HCMM     0.196  3     0.00 
+CB   CB   CR   CR       0.225  2   180.00 
+CB   CB   CB   CR       3.500  2   180.00 
+CB   NPYD CB   CR       3.500  2   180.00 
+NPYD CB   CR   HCMM     0.100  3     0.00 
+NPYD CB   CR   CR       0.100  3     0.00 
+HCMM CR   CR   HCMM     0.142  1     0.00 
+HCMM CR   CR   HCMM    -0.693  2   180.00 
+HCMM CR   CR   HCMM     0.157  3     0.00 
+HCMM CR   CR   CR       0.320  1     0.00 
+HCMM CR   CR   CR      -0.315  2   180.00 
+HCMM CR   CR   CR       0.132  3     0.00 
+HCMM CR   NRP  CR       0.123  3     0.00 
+HCMM CR   NRP  HNRP     0.130  3     0.00 
+HCMM CR   NC=O C=O     -1.050  1     0.00 
+HCMM CR   NC=O C=O      0.681  2   180.00 
+HCMM CR   NC=O C=O      0.011  3     0.00 
+HCMM CR   NC=O CR       0.390  3     0.00 
+HCMM CR   CR   NRP      0.346  1     0.00 
+HCMM CR   CR   NRP     -0.265  2   180.00 
+HCMM CR   CR   NRP      0.139  3     0.00 
+HCMM CB   CB   HCMM     3.500  2   180.00 
+HOCO OR   C=O  CR      -0.583  1     0.00 
+HOCO OR   C=O  CR       2.539  2   180.00 
+HOCO OR   C=O  CR      -0.273  3     0.00 
+HOCO OR   C=O  O=C      0.831  1     0.00 
+HOCO OR   C=O  O=C      3.076  2   180.00 
+HOCO OR   C=O  O=C     -0.029  3     0.00 
+HCMM CB   CB   C=O      3.500  2   180.00 
+HCMM CR   CR   NC=O     0.213  3     0.00 
+HCMM CR   C=O  O=C      0.330  1     0.00 
+HCMM CR   C=O  O=C     -0.704  2   180.00 
+HCMM CR   C=O  O=C      0.154  3     0.00 
+HCMM CR   C=O  OR      -0.312  2   180.00 
+HCMM CR   C=O  OR       0.165  3     0.00 
+HCMM CB   CB   CR       3.500  2   180.00 
+HCMM CB   CB   CLMM     3.500  2   180.00 
+HCMM CR   CR   C=O     -0.128  1     0.00 
+HCMM CR   CR   C=O      0.029  2   180.00 
+CR   CR   NC=O C=O     -0.513  1     0.00 
+CR   CR   NC=O C=O      0.347  2   180.00 
+CR   CR   NC=O C=O      0.474  3     0.00 
+CR   CR   NC=O CR       0.150  3     0.00 
+CR   CR   CR   CR       0.051  1     0.00 
+CR   CR   CR   CR       0.341  2   180.00 
+CR   CR   CR   CR       0.166  3     0.00 
+CR   CR   CR   C=O      0.033  1     0.00 
+CR   CR   CR   C=O     -0.078  2   180.00 
+CR   CR   CR   C=O      0.071  3     0.00 
+CR   CR   CR   NRP     -0.324  1     0.00 
+CR   CR   CR   NRP      0.275  2   180.00 
+CR   CR   CR   NRP      0.295  3     0.00 
+CR   NC=O C=O  O=C     -0.160  1     0.00 
+CR   NC=O C=O  O=C      3.147  2   180.00 
+CR   NC=O C=O  O=C     -0.073  3     0.00 
+NC=O CR   CR   CR       0.150  3     0.00 
+CR   CR   C=O  O=C      0.412  1     0.00 
+CR   CR   C=O  O=C      0.070  2   180.00 
+CR   CR   C=O  O=C      0.163  3     0.00 
+CR   CR   C=O  OR      -0.059  1     0.00 
+CR   CR   C=O  OR      -0.167  2   180.00 
+CR   CR   C=O  OR       0.101  3     0.00 
+CR   CR   NRP  CR       0.125  3     0.00 
+CR   CR   NRP  HNRP     0.093  3     0.00 
+
+IMPROPER
+CB   CB   C=O  CB       1.943  0     0.00 
+CB   CB   CB   HCMM     1.079  0     0.00 
+CB   NPYD CB   HCMM     3.310  0     0.00 
+C=O  NC=O CB   O=C      9.356  0     0.00 
+NC=O CR   C=O  CR      -1.439  0     0.00 
+CR   CR   NC=O HCMM     0.000  0     0.00 
+CR   HCMM NC=O HCMM     0.000  0     0.00 
+CR   CR   CR   CR       0.000  0     0.00 
+CR   CR   CR   HCMM     0.000  0     0.00 
+CR   HCMM CR   HCMM     0.000  0     0.00 
+CR   NRP  CR   HCMM     0.000  0     0.00 
+CR   C=O  CR   HCMM     0.000  0     0.00 
+CB   CB   NPYD CLMM     2.519  0     0.00 
+NRP  CR   CR   CR       0.000  0     0.00 
+NRP  CR   CR   HNRP     0.000  0     0.00 
+CR   HCMM NRP  HCMM     0.000  0     0.00 
+CR   CR   NRP  HCMM     0.000  0     0.00 
+CR   CB   CR   HCMM     0.000  0     0.00 
+CB   NPYD CR   CB       2.519  0     0.00 
+C=O  OR   CR   O=C     10.147  0     0.00 
+
+NONBONDED nbxmod  5 atom cdiel shift vatom vdistance vswitch - 
+cutnb 14.0 ctofnb 12.0 ctonnb 10.0 eps 1.0 e14fac 1.0 wmin 1.5 
+CB      0.000000  -0.070000     1.992400    
+NPYD    0.000000  -0.200000     1.850000    
+HCMM    0.000000  -0.022000     1.320000    
+HOCO    0.000000  -0.046000     0.224500    
+CR      0.000000  -0.055000     2.175000   0.000000  -0.010000     1.900000    
+NC=O    0.000000  -0.200000     1.850000    
+C=O     0.000000  -0.110000     2.000000    
+O=C     0.000000  -0.120000     1.700000   0.000000  -0.120000     1.400000    
+CLMM    0.000000  -0.260000     2.040000    
+NRP     0.000000  -0.200000     1.850000    
+HNRP    0.000000  -0.046000     0.224500    
+OR      0.000000  -0.152100     1.770000    
+
+
